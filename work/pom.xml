@@ -18,7 +18,7 @@
         <dependency>
             <groupId>org.apache.poi</groupId>
             <artifactId>poi-ooxml</artifactId>
-            <version>5.2.3</version> <!-- You can check for the latest version -->
+            <version>5.4.0</version> <!-- You can check for the latest version -->
         </dependency>
         <dependency>
             <groupId>org.apache.poi</groupId>
